@@ -1,0 +1,21 @@
+# Skein
+
+> Skein reads the mail, invoices and spreadsheets your finance and operations team keeps chasing, then matches, reminds and closes. Demo project, fictional company.
+
+## About
+
+AI agent for finance and operations teams: invoice matching, supplier chasing and month-end close. Demo project, fictional company.
+
+## Services and prices
+
+- Starter: 1 workflow, up to 500 documents a month (example pricing) — 790 USD
+- Team: 5 workflows, up to 5,000 documents a month, ERP posting (example pricing) — 2,100 USD
+- Enterprise: Unlimited workflows, SSO and region choice, audit export (custom pricing)
+
+## Contact
+
+- Email: hello@skein.example
+
+## Pages
+
+- [Home](https://souwerop-lab.github.io/skein/): Skein: an AI agent that finishes back-office follow-up work
